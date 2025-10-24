@@ -1,0 +1,24 @@
+﻿{
+  "CRM": {
+    "HEADER": "CRM",
+    "SIDEBAR": {
+      "CRM": "CRM",
+      "PIPELINES": "Pipelines",
+      "OPPORTUNITIES": "Opportunities"
+    },
+    "PIPELINES": {
+      "TITLE": "Pipelines",
+      "DESCRIPTION": "Manage your sales pipelines",
+      "NEW_PIPELINE": "New Pipeline",
+      "EDIT_PIPELINE": "Edit Pipeline",
+      "DELETE_PIPELINE": "Delete Pipeline"
+    },
+    "OPPORTUNITIES": {
+      "TITLE": "Opportunities",
+      "DESCRIPTION": "Manage your sales opportunities",
+      "NEW_OPPORTUNITY": "New Opportunity",
+      "EDIT_OPPORTUNITY": "Edit Opportunity",
+      "DELETE_OPPORTUNITY": "Delete Opportunity"
+    }
+  }
+}

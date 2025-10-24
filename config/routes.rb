@@ -318,6 +318,23 @@ Rails.application.routes.draw do
             end
           end
 
+          # CRM Routes
+          namespace :crm do
+            resources :pipelines do
+              resources :pipeline_stages, path: 'stages'
+            end
+            resources :opportunities do
+              member do
+                patch :move_stage
+                patch :update_status
+              end
+              resources :opportunity_activities, path: 'activities'
+              resources :opportunity_notes, path: 'notes'
+              resources :opportunity_attachments, path: 'attachments'
+            end
+            resources :custom_fields
+          end
+
           resources :upload, only: [:create]
         end
       end

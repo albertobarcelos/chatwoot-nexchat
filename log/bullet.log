@@ -1,0 +1,767 @@
+2025-10-22 22:58:27[WARN] user: alberto
+POST /auth/sign_in
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_104960'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_104960'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/sessions_controller.rb:23:in 'DeviseOverrides::SessionsController#render_create_success'
+  /home/alberto/chatwoot-nexchat/enterprise/app/controllers/enterprise/devise_overrides/sessions_controller.rb:19:in 'Enterprise::DeviseOverrides::SessionsController#render_create_success'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/sessions_controller.rb:19:in 'DeviseOverrides::SessionsController#create'
+  /home/alberto/chatwoot-nexchat/enterprise/app/controllers/enterprise/devise_overrides/sessions_controller.rb:14:in 'Enterprise::DeviseOverrides::SessionsController#create'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:58:27[WARN] user: alberto
+POST /auth/sign_in
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_104960'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_104960'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/sessions_controller.rb:23:in 'DeviseOverrides::SessionsController#render_create_success'
+  /home/alberto/chatwoot-nexchat/enterprise/app/controllers/enterprise/devise_overrides/sessions_controller.rb:19:in 'Enterprise::DeviseOverrides::SessionsController#render_create_success'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/sessions_controller.rb:19:in 'DeviseOverrides::SessionsController#create'
+  /home/alberto/chatwoot-nexchat/enterprise/app/controllers/enterprise/devise_overrides/sessions_controller.rb:14:in 'Enterprise::DeviseOverrides::SessionsController#create'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:58:28[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:58:28[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:58:29[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:58:29[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:58:31[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:59:45[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:59:45[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:59:46[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:59:46[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:59:51[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?inbox_id=1&status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 22:59:53[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:02:58[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:02:58[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:02:58[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:02:58[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:03:12[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:03:12[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:03:13[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:03:13[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:03:13[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:04:08[WARN] user: alberto
+GET /super_admin/accounts
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:04:08[WARN] user: alberto
+GET /super_admin/accounts
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:04:14[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:04:14[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:04:15[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:04:15[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:04:16[WARN] user: alberto
+GET /super_admin/accounts
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:04:16[WARN] user: alberto
+GET /super_admin/accounts
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:04:42[WARN] user: alberto
+GET /super_admin/accounts/1
+AVOID eager loading detected
+  AccountUser => [:account]
+  Remove from your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_124984'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/accounts/show.html.erb:86:in 'block (2 levels) in _app_views_super_admin_accounts_show_html_erb___636187300310166943_124856'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/accounts/show.html.erb:78:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/accounts/show.html.erb:78:in 'block in _app_views_super_admin_accounts_show_html_erb___636187300310166943_124856'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/accounts/show.html.erb:36:in 'Hash#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/accounts/show.html.erb:36:in '_app_views_super_admin_accounts_show_html_erb___636187300310166943_124856'
+
+2025-10-22 23:05:04[WARN] user: alberto
+GET /super_admin/accounts
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:05:04[WARN] user: alberto
+GET /super_admin/accounts
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:06:59[WARN] user: alberto
+GET /super_admin/accounts?ide_webview_request_time=1761188819145
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:06:59[WARN] user: alberto
+GET /super_admin/accounts?ide_webview_request_time=1761188819145
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:07:41[WARN] user: alberto
+GET /super_admin/accounts?ide_webview_request_time=1761188860728
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:07:41[WARN] user: alberto
+GET /super_admin/accounts?ide_webview_request_time=1761188860728
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:09:02[WARN] user: alberto
+GET /super_admin/accounts
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:09:02[WARN] user: alberto
+GET /super_admin/accounts
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:09:55[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:09:55[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:09:55[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:09:55[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:09:56[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:10:19[WARN] user: alberto
+GET /super_admin/accounts
+Need Counter Cache with Active Record size
+  Account => [:conversations]
+
+2025-10-22 23:10:19[WARN] user: alberto
+GET /super_admin/accounts
+USE eager loading detected
+  Account => [:conversations]
+  Add to your query: .includes([:conversations])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/fields/count_field.rb:5:in 'CountField#to_s'
+  /home/alberto/chatwoot-nexchat/app/views/fields/count_field/_index.html.erb:1:in '_app_views_fields_count_field__index_html_erb___1646730569045861702_117872'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:69:in 'block (2 levels) in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:63:in 'block in _app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/_collection.html.erb:56:in '_app_views_super_admin_application__collection_html_erb__3295081731731758078_119072'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/application/index.html.erb:65:in '_app_views_super_admin_application_index_html_erb__3038537999692510051_117744'
+
+2025-10-22 23:12:24[WARN] user: alberto
+GET /super_admin/users/1
+USE eager loading detected
+  User => [:account_users]
+  Add to your query: .includes([:account_users])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/models/concerns/avatarable.rb:14:in 'Avatarable#avatar_url'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/show.html.erb:37:in '_app_views_super_admin_users_show_html_erb__3862459965279700826_159600'
+
+2025-10-22 23:12:24[WARN] user: alberto
+GET /super_admin/users/1
+AVOID eager loading detected
+  SuperAdmin => [:avatar_attachment]
+  Remove from your query: .includes([:avatar_attachment])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/controllers/super_admin/users_controller.rb:68:in 'SuperAdmin::UsersController#find_resource'
+
+2025-10-22 23:12:24[WARN] user: alberto
+GET /super_admin/users/1
+AVOID eager loading detected
+  AccountUser => [:user]
+  Remove from your query: .includes([:user])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/_collection.html.erb:56:in '_app_views_super_admin_users__collection_html_erb___4543729322672866605_159720'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/show.html.erb:52:in 'block (2 levels) in _app_views_super_admin_users_show_html_erb__3862459965279700826_159600'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/show.html.erb:43:in 'Array#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/show.html.erb:43:in 'block in _app_views_super_admin_users_show_html_erb__3862459965279700826_159600'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/show.html.erb:37:in 'Hash#each'
+  /home/alberto/chatwoot-nexchat/app/views/super_admin/users/show.html.erb:37:in '_app_views_super_admin_users_show_html_erb__3862459965279700826_159600'
+
+2025-10-22 23:13:33[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:13:33[WARN] user: alberto
+GET /auth/validate_token
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:2:in 'block in _app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/_auth.json.jbuilder:1:in '_app_views_devise__auth_json_jbuilder___4176910833467089366_105880'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:3:in 'block in _app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/views/devise/token.json.jbuilder:1:in '_app_views_devise_token_json_jbuilder__1452559567622639928_105784'
+  /home/alberto/chatwoot-nexchat/app/controllers/devise_overrides/token_validations_controller.rb:5:in 'DeviseOverrides::TokenValidationsController#validate_token'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:13:33[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:13:33[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:13:34[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:14:00[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:account]
+  Add to your query: .includes([:account])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:14:00[WARN] user: alberto
+PUT /api/v1/profile
+USE eager loading detected
+  AccountUser => [:custom_role]
+  Add to your query: .includes([:custom_role])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:23:in 'block (2 levels) in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:21:in 'block in _app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/models/_user.json.jbuilder:20:in '_app_views_api_v__models__user_json_jbuilder__2939441509867755338_104968'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/profiles/update.json.jbuilder:1:in '_app_views_api_v__profiles_update_json_jbuilder___3577362408216526294_106256'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+
+2025-10-22 23:14:13[WARN] user: alberto
+GET /api/v1/accounts/1/conversations?status=open&assignee_type=me&page=1&sort_by=last_activity_at_desc
+AVOID eager loading detected
+  Conversation => [:taggings, :assignee]
+  Remove from your query: .includes([:taggings, :assignee])
+Call stack
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:9:in 'block (2 levels) in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:8:in 'block in _app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/views/api/v1/accounts/conversations/index.json.jbuilder:1:in '_app_views_api_v__accounts_conversations_index_json_jbuilder___3319262151245739309_107952'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:29:in 'SwitchLocale#switch_locale_using_account_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/request_exception_handler.rb:11:in 'RequestExceptionHandler#handle_with_exception'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:56:in 'SwitchLocale#set_locale'
+  /home/alberto/chatwoot-nexchat/app/controllers/concerns/switch_locale.rb:19:in 'SwitchLocale#switch_locale'
+

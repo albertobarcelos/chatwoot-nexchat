@@ -1,0 +1,780 @@
+# Logfile created on 2025-10-22 21:44:26 -0400 by logger.rb/v1.7.0
+D, [2025-10-22T21:44:26.561919 #37119] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T21:44:26.561973 #37119] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T21:44:26.561996 #37119] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T21:44:26.562017 #37119] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T21:44:26.562038 #37119] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T21:44:26.562058 #37119] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T21:44:26.562078 #37119] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T21:44:26.562098 #37119] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T21:44:26.562119 #37119] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T21:44:26.562139 #37119] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T21:44:26.562159 #37119] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T21:44:26.562179 #37119] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T21:44:26.562207 #37119]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T21:44:26.562230 #37119]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T21:44:26.562249 #37119]  INFO -- : Available resources: 
+D, [2025-10-22T21:44:26.562299 #37119] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T21:44:26.562325 #37119] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T21:50:14.209151 #37495] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T21:50:14.209233 #37495] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T21:50:14.209250 #37495] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T21:50:14.209263 #37495] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T21:50:14.209275 #37495] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T21:50:14.209287 #37495] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T21:50:14.209300 #37495] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T21:50:14.209317 #37495] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T21:50:14.209330 #37495] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T21:50:14.209342 #37495] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T21:50:14.209353 #37495] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T21:50:14.209364 #37495] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T21:50:14.209380 #37495]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T21:50:14.209393 #37495]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T21:50:14.209405 #37495]  INFO -- : Available resources: 
+D, [2025-10-22T21:50:14.209439 #37495] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T21:50:14.209452 #37495] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:07:58.296161 #38546] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:07:58.296544 #38546] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:07:58.296570 #38546] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:07:58.296584 #38546] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:07:58.296595 #38546] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:07:58.296606 #38546] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:07:58.296616 #38546] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:07:58.296626 #38546] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:07:58.296637 #38546] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:07:58.296648 #38546] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:07:58.296665 #38546] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:07:58.296676 #38546] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:07:58.296693 #38546]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:07:58.296707 #38546]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:07:58.296718 #38546]  INFO -- : Available resources: 
+D, [2025-10-22T22:07:58.296752 #38546] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:07:58.296764 #38546] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:47:35.391881 #50994] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:47:35.392648 #50994] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:47:35.392709 #50994] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:47:35.392725 #50994] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:47:35.392738 #50994] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:47:35.392750 #50994] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:47:35.392762 #50994] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:47:35.392775 #50994] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:47:35.392789 #50994] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:47:35.392801 #50994] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:47:35.392813 #50994] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:47:35.392824 #50994] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:47:35.392851 #50994]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:47:35.392867 #50994]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:47:35.392880 #50994]  INFO -- : Available resources: 
+D, [2025-10-22T22:47:35.392930 #50994] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:47:35.392944 #50994] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:47:53.796715 #51048] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:47:53.796772 #51048] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:47:53.796786 #51048] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:47:53.796798 #51048] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:47:53.796809 #51048] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:47:53.796820 #51048] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:47:53.796897 #51048] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:47:53.796909 #51048] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:47:53.796924 #51048] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:47:53.796935 #51048] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:47:53.796947 #51048] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:47:53.796958 #51048] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:47:53.796979 #51048]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:47:53.796992 #51048]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:47:53.797003 #51048]  INFO -- : Available resources: 
+D, [2025-10-22T22:47:53.797032 #51048] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:47:53.797045 #51048] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:49:41.236735 #51164] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:49:41.236797 #51164] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:49:41.236813 #51164] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:49:41.236824 #51164] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:49:41.236834 #51164] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:49:41.236843 #51164] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:49:41.236853 #51164] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:49:41.236863 #51164] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:49:41.236873 #51164] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:49:41.236883 #51164] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:49:41.236893 #51164] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:49:41.236902 #51164] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:49:41.236917 #51164]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:49:41.236930 #51164]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:49:41.236940 #51164]  INFO -- : Available resources: 
+D, [2025-10-22T22:49:41.236969 #51164] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:49:41.236982 #51164] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:50:14.386057 #51220] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:50:14.386144 #51220] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:50:14.386160 #51220] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:50:14.386171 #51220] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:50:14.386182 #51220] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:50:14.386206 #51220] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:50:14.386260 #51220] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:50:14.386270 #51220] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:50:14.386281 #51220] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:50:14.386290 #51220] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:50:14.386299 #51220] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:50:14.386308 #51220] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:50:14.386322 #51220]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:50:14.386335 #51220]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:50:14.386345 #51220]  INFO -- : Available resources: 
+D, [2025-10-22T22:50:14.386378 #51220] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:50:14.386390 #51220] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:50:59.050272 #51328] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:50:59.050340 #51328] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:50:59.050355 #51328] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:50:59.050367 #51328] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:50:59.050380 #51328] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:50:59.050390 #51328] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:50:59.050400 #51328] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:50:59.050411 #51328] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:50:59.050422 #51328] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:50:59.050433 #51328] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:50:59.050452 #51328] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:50:59.050463 #51328] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:50:59.050481 #51328]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:50:59.050494 #51328]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:50:59.050506 #51328]  INFO -- : Available resources: 
+D, [2025-10-22T22:50:59.050539 #51328] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:50:59.050552 #51328] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:53:04.604772 #51421] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:53:04.604861 #51421] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:53:04.604880 #51421] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:53:04.604894 #51421] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:53:04.604907 #51421] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:53:04.604919 #51421] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:53:04.604932 #51421] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:53:04.604944 #51421] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:53:04.604959 #51421] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:53:04.604972 #51421] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:53:04.604984 #51421] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:53:04.604998 #51421] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:53:04.605017 #51421]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:53:04.605033 #51421]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:53:04.605046 #51421]  INFO -- : Available resources: 
+D, [2025-10-22T22:53:04.605085 #51421] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:53:04.605100 #51421] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:53:06.920853 #51422] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:53:06.920948 #51422] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:53:06.920974 #51422] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:53:06.921133 #51422] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:53:06.921227 #51422] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:53:06.921264 #51422] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:53:06.921292 #51422] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:53:06.921395 #51422] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:53:06.921434 #51422] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:53:06.921454 #51422] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:53:06.921470 #51422] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:53:06.921487 #51422] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:53:06.921519 #51422]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:53:06.921549 #51422]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:53:06.921669 #51422]  INFO -- : Available resources: 
+D, [2025-10-22T22:53:06.921781 #51422] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:53:06.921811 #51422] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:53:49.886304 #51587] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T22:53:49.886390 #51587] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T22:53:49.886406 #51587] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T22:53:49.886419 #51587] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T22:53:49.886430 #51587] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T22:53:49.886440 #51587] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T22:53:49.886451 #51587] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T22:53:49.886462 #51587] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T22:53:49.886475 #51587] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T22:53:49.886486 #51587] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T22:53:49.886496 #51587] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T22:53:49.886506 #51587] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T22:53:49.886524 #51587]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T22:53:49.886538 #51587]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T22:53:49.886549 #51587]  INFO -- : Available resources: 
+D, [2025-10-22T22:53:49.886585 #51587] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T22:53:49.886598 #51587] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T22:53:51.255785 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T22:54:08.435792 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T22:54:55.626058 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T22:55:36.204488 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T22:55:39.728527 #51587] DEBUG -- : Rack request path: /app/login
+D, [2025-10-22T22:55:40.010505 #51587] DEBUG -- : Rack request path: /app/login
+D, [2025-10-22T22:55:41.584490 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T22:56:02.912075 #51587] DEBUG -- : Rack request path: /app/login
+D, [2025-10-22T22:56:11.201644 #51587] DEBUG -- : Rack request path: /auth/sign_in
+D, [2025-10-22T22:56:18.673327 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T22:56:19.811782 #51587] DEBUG -- : Rack request path: /app/login
+D, [2025-10-22T22:58:25.911525 #51587] DEBUG -- : Rack request path: /auth/sign_in
+D, [2025-10-22T22:58:27.038993 #51587] DEBUG -- : Rack request path: /app/accounts/1/dashboard
+D, [2025-10-22T22:58:28.094241 #51587] DEBUG -- : Rack request path: /auth/validate_token
+D, [2025-10-22T22:58:28.133073 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T22:58:28.878096 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/
+D, [2025-10-22T22:58:28.955049 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T22:58:29.100494 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notifications/unread_count
+D, [2025-10-22T22:58:29.103937 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T22:58:29.104163 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T22:58:29.113826 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_attribute_definitions
+D, [2025-10-22T22:58:29.531456 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T22:58:29.632991 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T22:58:29.697633 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/agents
+D, [2025-10-22T22:58:29.712118 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/portals
+D, [2025-10-22T22:58:29.733584 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/captain/assistants
+D, [2025-10-22T22:58:29.941754 #51587] DEBUG -- : Rack request path: /api/v1/profile/set_active_account
+D, [2025-10-22T22:58:30.031313 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T22:58:30.040262 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/integrations/apps
+D, [2025-10-22T22:58:30.250852 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T22:58:30.283348 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/labels
+D, [2025-10-22T22:58:30.470356 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T22:58:30.539797 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/inboxes
+D, [2025-10-22T22:58:30.759091 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/teams
+D, [2025-10-22T22:58:30.936406 #51587] DEBUG -- : Rack request path: /enterprise/api/v1/accounts/1/limits
+D, [2025-10-22T22:58:31.163905 #51587] DEBUG -- : Rack request path: /cable
+D, [2025-10-22T22:58:31.593760 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T22:59:34.314444 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations/1/messages
+D, [2025-10-22T22:59:34.340908 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/assignable_agents
+D, [2025-10-22T22:59:34.355350 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations/1/labels
+D, [2025-10-22T22:59:34.527020 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations/1/attachments
+D, [2025-10-22T22:59:35.011712 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations/1/update_last_seen
+D, [2025-10-22T22:59:45.479399 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations/1/messages
+D, [2025-10-22T22:59:45.574881 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T22:59:45.818363 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T22:59:51.644769 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T22:59:51.836579 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T22:59:53.670275 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T22:59:53.917825 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:02:58.646653 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:02:58.756049 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:02:58.771181 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T23:02:58.906892 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T23:03:06.095471 #51587] DEBUG -- : Rack request path: /super_admin
+D, [2025-10-22T23:03:06.244316 #51587] DEBUG -- : Rack request path: /super_admin
+D, [2025-10-22T23:03:06.271361 #51587] DEBUG -- : Rack request path: /super_admin/sign_in
+D, [2025-10-22T23:03:06.825827 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:03:10.596541 #51587] DEBUG -- : Rack request path: /app/accounts/1/dashboard
+D, [2025-10-22T23:03:12.179130 #51587] DEBUG -- : Rack request path: /auth/validate_token
+D, [2025-10-22T23:03:12.232216 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:03:12.746760 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/
+D, [2025-10-22T23:03:12.838604 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:03:12.967814 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notifications/unread_count
+D, [2025-10-22T23:03:12.970776 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_attribute_definitions
+D, [2025-10-22T23:03:12.975044 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:03:12.978069 #51587] DEBUG -- : Rack request path: /enterprise/api/v1/accounts/1/limits
+D, [2025-10-22T23:03:13.203761 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:03:13.254141 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T23:03:13.264737 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/agents
+D, [2025-10-22T23:03:13.290973 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/portals
+D, [2025-10-22T23:03:13.305408 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/captain/assistants
+D, [2025-10-22T23:03:13.570311 #51587] DEBUG -- : Rack request path: /api/v1/profile/set_active_account
+D, [2025-10-22T23:03:13.665339 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:03:13.683407 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/integrations/apps
+D, [2025-10-22T23:03:13.837834 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:03:13.847275 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:03:13.852327 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/labels
+D, [2025-10-22T23:03:13.999611 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:03:14.217024 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:03:14.246966 #51587] DEBUG -- : Rack request path: /cable
+D, [2025-10-22T23:03:14.270804 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/teams
+D, [2025-10-22T23:03:25.469358 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notification_settings
+D, [2025-10-22T23:03:25.705387 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notification_settings
+D, [2025-10-22T23:03:30.628172 #51587] DEBUG -- : Rack request path: /super_admin/sign_in
+D, [2025-10-22T23:03:31.107058 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:02.559012 #51587] DEBUG -- : Rack request path: /super_admin/sign_in
+D, [2025-10-22T23:04:02.735179 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:04:04.448459 #51587] DEBUG -- : Rack request path: /assets/administrate/application.debug-5eb05517b603f68cd9c0ee262914f9a9b306b03204967889636fd47c1e5b84db.css
+D, [2025-10-22T23:04:04.506666 #51587] DEBUG -- : Rack request path: /assets/administrate-field-active_storage/application.debug-04e0e6f2d8c98e8925dc37c8a724f9d1ab637ce082b984173ed1fee6249b81dd.css
+D, [2025-10-22T23:04:04.571254 #51587] DEBUG -- : Rack request path: /assets/belongs_to_search.debug-01e57d2bea8b4cb98747a34020f32e48d4718b18c788a2ee18a946d335c3f2c3.js
+D, [2025-10-22T23:04:04.830719 #51587] DEBUG -- : Rack request path: /assets/administrate/application.debug-93e9e0c7b92873cea17fcea809ed68febca918321964a8c1155ef8be8fb0666c.js
+D, [2025-10-22T23:04:04.892790 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:04:05.367563 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:08.402213 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:04:08.985705 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:04:09.408365 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:12.969616 #51587] DEBUG -- : Rack request path: /app/accounts/1/profile/settings
+D, [2025-10-22T23:04:14.245248 #51587] DEBUG -- : Rack request path: /auth/validate_token
+D, [2025-10-22T23:04:14.297539 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:14.830944 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/
+D, [2025-10-22T23:04:14.931850 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:04:15.069058 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notifications/unread_count
+D, [2025-10-22T23:04:15.079552 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_attribute_definitions
+D, [2025-10-22T23:04:15.088481 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:04:15.102322 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:04:15.105531 #51587] DEBUG -- : Rack request path: /enterprise/api/v1/accounts/1/limits
+D, [2025-10-22T23:04:15.352730 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notification_settings
+D, [2025-10-22T23:04:15.365788 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/captain/assistants
+D, [2025-10-22T23:04:15.393220 #51587] DEBUG -- : Rack request path: /api/v1/profile/set_active_account
+D, [2025-10-22T23:04:15.443953 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:04:15.543451 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notification_settings
+D, [2025-10-22T23:04:15.560038 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:04:15.617488 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/labels
+D, [2025-10-22T23:04:15.656883 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:04:15.696105 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/teams
+D, [2025-10-22T23:04:15.747286 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/integrations/apps
+D, [2025-10-22T23:04:15.760635 #51587] DEBUG -- : Rack request path: /cable
+D, [2025-10-22T23:04:15.899389 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:04:16.546874 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:04:16.990808 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:19.041816 #51587] DEBUG -- : Rack request path: /super_admin/accounts/1/edit
+D, [2025-10-22T23:04:19.732364 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:04:20.196042 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:42.064774 #51587] DEBUG -- : Rack request path: /super_admin/accounts/1
+D, [2025-10-22T23:04:42.142191 #51587] DEBUG -- : Rack request path: /super_admin/accounts/1
+D, [2025-10-22T23:04:42.862912 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:04:43.311155 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:04:59.473995 #51587] DEBUG -- : Rack request path: /super_admin
+D, [2025-10-22T23:04:59.981633 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:05:00.498563 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:05:03.768000 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:05:04.268140 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:05:04.714278 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:05:06.367065 #51587] DEBUG -- : Rack request path: /super_admin/accounts/new
+D, [2025-10-22T23:05:07.135672 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:05:07.693854 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:06:10.850732 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:06:13.123669 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:06:59.157953 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:06:59.683137 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:07:00.150657 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:07:01.908485 #51587] DEBUG -- : Rack request path: /super_admin/accounts/new
+D, [2025-10-22T23:07:02.621051 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:07:03.391370 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:07:19.318025 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:07:20.990746 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:07:40.740417 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:07:41.538103 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:07:42.124963 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:07:42.968510 #51587] DEBUG -- : Rack request path: /super_admin/accounts/new
+D, [2025-10-22T23:07:43.686582 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:07:44.119011 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:08:01.511667 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:08:01.612140 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:08:02.220677 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:08:02.856157 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:08:21.352343 #51587] DEBUG -- : Rack request path: /super_admin/users.json
+D, [2025-10-22T23:08:22.489011 #51587] DEBUG -- : Rack request path: /super_admin/account_users
+D, [2025-10-22T23:08:22.544763 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:08:22.578823 #51587] DEBUG -- : Rack request path: /super_admin/users.json
+D, [2025-10-22T23:08:23.339247 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:08:23.856676 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:08:28.461161 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5/seed
+D, [2025-10-22T23:08:28.497175 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:08:29.160696 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:08:29.613029 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:08:51.784961 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5/reset_cache
+D, [2025-10-22T23:08:51.852771 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:08:52.516244 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:08:52.971785 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:08:59.113090 #51587] DEBUG -- : Rack request path: /super_admin
+D, [2025-10-22T23:08:59.629124 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:09:00.137491 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:01.614214 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:09:02.200704 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:09:02.655806 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:04.259626 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5/edit
+D, [2025-10-22T23:09:04.913318 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:09:05.383276 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:24.331289 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:09:24.413594 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:09:25.151567 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:09:25.841642 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:42.483644 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq
+D, [2025-10-22T23:09:42.584509 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/stylesheets/bootstrap.css
+D, [2025-10-22T23:09:42.587491 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/stylesheets/application.css
+D, [2025-10-22T23:09:42.590762 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/javascripts/dashboard.js
+D, [2025-10-22T23:09:42.594761 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/javascripts/chart.min.js
+D, [2025-10-22T23:09:42.599609 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/javascripts/application.js
+D, [2025-10-22T23:09:42.669084 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/javascripts/base-charts.js
+D, [2025-10-22T23:09:42.673999 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/javascripts/dashboard-charts.js
+D, [2025-10-22T23:09:42.758053 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/images/status.png
+D, [2025-10-22T23:09:42.790211 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/stylesheets/application-dark.css
+D, [2025-10-22T23:09:42.985708 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/javascripts/chartjs-plugin-annotation.min.js
+D, [2025-10-22T23:09:43.041237 #51587] DEBUG -- : Rack request path: /monitoring/sidekiq/stats
+D, [2025-10-22T23:09:44.583439 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:09:45.391698 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:46.851154 #51587] DEBUG -- : Rack request path: /super_admin/instance_status
+D, [2025-10-22T23:09:47.410855 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:09:47.917276 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:51.729392 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5
+D, [2025-10-22T23:09:52.573535 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:53.556437 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T23:09:54.838372 #51587] DEBUG -- : Rack request path: /auth/validate_token
+D, [2025-10-22T23:09:54.890287 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:09:55.596586 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/
+D, [2025-10-22T23:09:55.686197 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:09:55.845006 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notifications/unread_count
+D, [2025-10-22T23:09:55.849796 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_attribute_definitions
+D, [2025-10-22T23:09:55.855774 #51587] DEBUG -- : Rack request path: /enterprise/api/v1/accounts/1/limits
+D, [2025-10-22T23:09:55.863259 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:09:56.274557 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:09:56.298808 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T23:09:56.331544 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/agents
+D, [2025-10-22T23:09:56.401880 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/portals
+D, [2025-10-22T23:09:56.436150 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/captain/assistants
+D, [2025-10-22T23:09:56.719164 #51587] DEBUG -- : Rack request path: /api/v1/profile/set_active_account
+D, [2025-10-22T23:09:56.755522 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:09:56.797643 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/integrations/apps
+D, [2025-10-22T23:09:56.903120 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:09:57.053341 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:09:57.056331 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/labels
+D, [2025-10-22T23:09:57.180286 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:09:57.272203 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:09:57.281726 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/inboxes
+D, [2025-10-22T23:09:57.388315 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/teams
+D, [2025-10-22T23:09:57.440859 #51587] DEBUG -- : Rack request path: /cable
+D, [2025-10-22T23:10:12.663432 #51587] DEBUG -- : Rack request path: /super_admin
+D, [2025-10-22T23:10:12.825142 #51587] DEBUG -- : Rack request path: /super_admin
+D, [2025-10-22T23:10:13.436542 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:14.012067 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:14.971730 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:10:15.460731 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:15.906601 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:18.835488 #51587] DEBUG -- : Rack request path: /super_admin/accounts
+D, [2025-10-22T23:10:19.405110 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:20.029335 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:21.631372 #51587] DEBUG -- : Rack request path: /super_admin/accounts/5/edit
+D, [2025-10-22T23:10:22.306931 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:22.806356 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:28.563075 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:10:29.077738 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:29.501154 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:30.446933 #51587] DEBUG -- : Rack request path: /super_admin/users/new
+D, [2025-10-22T23:10:30.993337 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:31.502201 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:51.529497 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:10:51.713989 #51587] DEBUG -- : Rack request path: /super_admin/users/new
+D, [2025-10-22T23:10:52.177016 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:52.600042 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:10:58.660526 #51587] DEBUG -- : Rack request path: /super_admin/users/new
+D, [2025-10-22T23:10:59.144564 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:10:59.592932 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:11:00.806360 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:11:01.549011 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:11:02.012283 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:11:03.718442 #51587] DEBUG -- : Rack request path: /super_admin/users/new
+D, [2025-10-22T23:11:04.211994 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:11:04.883017 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:11:23.068007 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:11:24.731411 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:20.500816 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:12:21.183332 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:21.907619 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:23.658245 #51587] DEBUG -- : Rack request path: /super_admin/users/1
+D, [2025-10-22T23:12:24.169401 #51587] DEBUG -- : Rack request path: /assets/secretField.debug-1b55498b6f4f13954f8944f60f716a69b45cdbdc4ca23672f355f3b77cb7b445.js
+D, [2025-10-22T23:12:24.292513 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:24.792168 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:29.113374 #51587] DEBUG -- : Rack request path: /super_admin/users
+D, [2025-10-22T23:12:29.620102 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:30.050884 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:30.552464 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps
+D, [2025-10-22T23:12:31.108732 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:31.631825 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:33.003309 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps/new
+D, [2025-10-22T23:12:33.463605 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:33.912727 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:40.802373 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps
+D, [2025-10-22T23:12:40.869227 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps/1
+D, [2025-10-22T23:12:41.494694 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:42.326354 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:47.440378 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps
+D, [2025-10-22T23:12:47.909651 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:48.348916 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:50.049939 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps/1/edit
+D, [2025-10-22T23:12:50.544660 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:50.984828 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:51.952218 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps/1
+D, [2025-10-22T23:12:51.986053 #51587] DEBUG -- : Rack request path: /super_admin/platform_apps/1
+D, [2025-10-22T23:12:52.627956 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:53.127979 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:56.358143 #51587] DEBUG -- : Rack request path: /super_admin/agent_bots
+D, [2025-10-22T23:12:56.971508 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:57.745532 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:12:57.895620 #51587] DEBUG -- : Rack request path: /super_admin/settings
+D, [2025-10-22T23:12:58.888971 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:12:59.449161 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:13:08.375545 #51587] DEBUG -- : Rack request path: /super_admin/settings
+D, [2025-10-22T23:13:09.190016 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:13:09.789275 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:13:17.515722 #51587] DEBUG -- : Rack request path: /super_admin/settings
+D, [2025-10-22T23:13:18.142251 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:13:18.819016 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:13:23.626911 #51587] DEBUG -- : Rack request path: /super_admin/app_config
+D, [2025-10-22T23:13:24.141671 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:13:24.612586 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:13:25.772041 #51587] DEBUG -- : Rack request path: /super_admin/app_config
+D, [2025-10-22T23:13:26.370251 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:13:26.961120 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:13:30.735505 #51587] DEBUG -- : Rack request path: /super_admin/instance_status
+D, [2025-10-22T23:13:31.342368 #51587] DEBUG -- : Rack request path: /packs/js/sdk.js
+D, [2025-10-22T23:13:31.780936 #51587] DEBUG -- : Rack request path: /
+D, [2025-10-22T23:13:32.874859 #51587] DEBUG -- : Rack request path: /auth/validate_token
+D, [2025-10-22T23:13:32.931249 #51587] DEBUG -- : Rack request path: /@vite/client
+D, [2025-10-22T23:13:33.427648 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/
+D, [2025-10-22T23:13:33.522982 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:13:33.662112 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notifications/unread_count
+D, [2025-10-22T23:13:33.662260 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_attribute_definitions
+D, [2025-10-22T23:13:33.662362 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:13:33.675877 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/custom_filters
+D, [2025-10-22T23:13:33.931957 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:13:33.945732 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T23:13:33.960456 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/agents
+D, [2025-10-22T23:13:33.972976 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/portals
+D, [2025-10-22T23:13:34.012567 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/captain/assistants
+D, [2025-10-22T23:13:34.200493 #51587] DEBUG -- : Rack request path: /api/v1/profile/set_active_account
+D, [2025-10-22T23:13:34.280720 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:13:34.309320 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/integrations/apps
+D, [2025-10-22T23:13:34.540023 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:13:34.563744 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:13:34.589740 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/labels
+D, [2025-10-22T23:13:34.650910 #51587] DEBUG -- : Rack request path: /enterprise/api/v1/accounts/1/limits
+D, [2025-10-22T23:13:34.800327 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/cache_keys
+D, [2025-10-22T23:13:34.900781 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/teams
+D, [2025-10-22T23:13:34.975122 #51587] DEBUG -- : Rack request path: /cable
+D, [2025-10-22T23:13:46.297309 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notification_settings
+D, [2025-10-22T23:13:46.379440 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/notification_settings
+D, [2025-10-22T23:13:59.945444 #51587] DEBUG -- : Rack request path: /api/v1/profile
+D, [2025-10-22T23:14:12.265537 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/captain/assistants
+D, [2025-10-22T23:14:12.970279 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:14:13.083696 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/dashboard_apps
+D, [2025-10-22T23:14:13.094592 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/agents
+D, [2025-10-22T23:14:13.100798 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/portals
+D, [2025-10-22T23:14:13.395791 #51587] DEBUG -- : Rack request path: /api/v1/accounts/1/conversations
+D, [2025-10-22T23:49:16.435575 #53492] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T23:49:16.436666 #53492] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T23:49:16.436706 #53492] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T23:49:16.436718 #53492] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T23:49:16.436729 #53492] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T23:49:16.436739 #53492] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T23:49:16.436749 #53492] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T23:49:16.436759 #53492] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T23:49:16.436769 #53492] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T23:49:16.436779 #53492] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T23:49:16.436789 #53492] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T23:49:16.436798 #53492] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T23:49:16.436814 #53492]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T23:49:16.436827 #53492]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T23:49:16.436837 #53492]  INFO -- : Available resources: 
+D, [2025-10-22T23:49:16.436869 #53492] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T23:49:16.436882 #53492] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T23:49:44.714627 #53543] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T23:49:44.714696 #53543] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T23:49:44.714710 #53543] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T23:49:44.714721 #53543] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T23:49:44.714732 #53543] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T23:49:44.714741 #53543] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T23:49:44.714751 #53543] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T23:49:44.714760 #53543] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T23:49:44.714771 #53543] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T23:49:44.714780 #53543] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T23:49:44.714789 #53543] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T23:49:44.714799 #53543] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T23:49:44.714813 #53543]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T23:49:44.714825 #53543]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T23:49:44.714843 #53543]  INFO -- : Available resources: 
+D, [2025-10-22T23:49:44.714871 #53543] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T23:49:44.714883 #53543] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T23:51:31.986450 #53662] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T23:51:31.986539 #53662] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T23:51:31.986560 #53662] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T23:51:31.986584 #53662] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T23:51:31.986594 #53662] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T23:51:31.986604 #53662] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T23:51:31.986613 #53662] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T23:51:31.986623 #53662] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T23:51:31.986633 #53662] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T23:51:31.986643 #53662] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T23:51:31.986653 #53662] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T23:51:31.986662 #53662] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T23:51:31.986676 #53662]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T23:51:31.986688 #53662]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T23:51:31.986699 #53662]  INFO -- : Available resources: 
+D, [2025-10-22T23:51:31.986727 #53662] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T23:51:31.986739 #53662] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-22T23:52:12.335750 #53720] DEBUG -- : Registered tool: write_project_file
+D, [2025-10-22T23:52:12.335818 #53720] DEBUG -- : Registered tool: shell_eval
+D, [2025-10-22T23:52:12.335835 #53720] DEBUG -- : Registered tool: read_project_file
+D, [2025-10-22T23:52:12.335847 #53720] DEBUG -- : Registered tool: project_eval
+D, [2025-10-22T23:52:12.335858 #53720] DEBUG -- : Registered tool: list_project_files
+D, [2025-10-22T23:52:12.335869 #53720] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-22T23:52:12.335879 #53720] DEBUG -- : Registered tool: get_package_location
+D, [2025-10-22T23:52:12.335890 #53720] DEBUG -- : Registered tool: get_models
+D, [2025-10-22T23:52:12.335902 #53720] DEBUG -- : Registered tool: get_logs
+D, [2025-10-22T23:52:12.335912 #53720] DEBUG -- : Registered tool: get_docs
+D, [2025-10-22T23:52:12.335922 #53720] DEBUG -- : Registered tool: execute_sql_query
+D, [2025-10-22T23:52:12.335933 #53720] DEBUG -- : Registered tool: edit_project_file
+I, [2025-10-22T23:52:12.335949 #53720]  INFO -- : Starting MCP server as Rack middleware: tidewave v0.2.0
+I, [2025-10-22T23:52:12.335963 #53720]  INFO -- : Available tools: write_project_file, shell_eval, read_project_file, project_eval, list_project_files, get_source_location, get_package_location, get_models, get_logs, get_docs, execute_sql_query, edit_project_file
+I, [2025-10-22T23:52:12.335974 #53720]  INFO -- : Available resources: 
+D, [2025-10-22T23:52:12.336005 #53720] DEBUG -- : Starting Rack transport with path prefix: /tidewave
+D, [2025-10-22T23:52:12.336019 #53720] DEBUG -- : DNS rebinding protection enabled. Allowed origins: 
+D, [2025-10-23T08:32:16.271642 #73830] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T08:32:16.272512 #73830] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T08:32:16.272545 #73830] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T08:32:16.272564 #73830] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T08:32:16.272587 #73830] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T08:32:16.272604 #73830] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T08:32:16.272633 #73830]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T08:32:16.272648 #73830]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T08:32:16.272660 #73830]  INFO -- : Available resources: 
+D, [2025-10-23T08:32:16.272680 #73830] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T08:36:15.546236 #74104] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T08:36:15.546347 #74104] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T08:36:15.546382 #74104] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T08:36:15.546398 #74104] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T08:36:15.546413 #74104] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T08:36:15.546428 #74104] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T08:36:15.546452 #74104]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T08:36:15.546465 #74104]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T08:36:15.546477 #74104]  INFO -- : Available resources: 
+D, [2025-10-23T08:36:15.546496 #74104] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:09:25.692406 #27812] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:09:25.693275 #27812] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:09:25.693420 #27812] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:09:25.693451 #27812] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:09:25.693500 #27812] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:09:25.693711 #27812] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:09:25.693805 #27812]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:09:25.693834 #27812]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:09:25.693850 #27812]  INFO -- : Available resources: 
+D, [2025-10-23T12:09:25.693879 #27812] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:09:47.885385 #28377] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:09:47.885549 #28377] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:09:47.885588 #28377] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:09:47.885612 #28377] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:09:47.885717 #28377] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:09:47.885758 #28377] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:09:47.885827 #28377]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:09:47.885937 #28377]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:09:47.885965 #28377]  INFO -- : Available resources: 
+D, [2025-10-23T12:09:47.885996 #28377] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:10:19.991501 #29183] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:10:19.991713 #29183] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:10:19.991767 #29183] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:10:19.991818 #29183] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:10:19.991868 #29183] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:10:19.991906 #29183] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:10:19.991954 #29183]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:10:19.992057 #29183]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:10:19.992215 #29183]  INFO -- : Available resources: 
+D, [2025-10-23T12:10:19.992268 #29183] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:10:25.033709 #29323] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:10:25.033875 #29323] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:10:25.033926 #29323] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:10:25.033965 #29323] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:10:25.033998 #29323] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:10:25.034028 #29323] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:10:25.034096 #29323]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:10:25.034138 #29323]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:10:25.034164 #29323]  INFO -- : Available resources: 
+D, [2025-10-23T12:10:25.034213 #29323] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:12:40.760091 #31742] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:12:40.760557 #31742] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:12:40.760627 #31742] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:12:40.760658 #31742] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:12:40.760686 #31742] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:12:40.760718 #31742] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:12:40.760798 #31742]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:12:40.760853 #31742]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:12:40.760890 #31742]  INFO -- : Available resources: 
+D, [2025-10-23T12:12:40.760925 #31742] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:13:08.526351 #32415] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:13:08.526457 #32415] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:13:08.526488 #32415] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:13:08.526525 #32415] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:13:08.526562 #32415] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:13:08.526611 #32415] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:13:08.526661 #32415]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:13:08.526715 #32415]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:13:08.526746 #32415]  INFO -- : Available resources: 
+D, [2025-10-23T12:13:08.526785 #32415] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:13:31.669643 #32831] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:13:31.669770 #32831] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:13:31.669801 #32831] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:13:31.669838 #32831] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:13:31.669891 #32831] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:13:31.669926 #32831] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:13:31.669960 #32831]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:13:31.669979 #32831]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:13:31.669995 #32831]  INFO -- : Available resources: 
+D, [2025-10-23T12:13:31.670021 #32831] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:14:17.358521 #33754] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:14:17.358711 #33754] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:14:17.358740 #33754] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:14:17.358759 #33754] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:14:17.358775 #33754] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:14:17.358791 #33754] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:14:17.358816 #33754]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:14:17.358832 #33754]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:14:17.358886 #33754]  INFO -- : Available resources: 
+D, [2025-10-23T12:14:17.358915 #33754] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:38:01.735368 #59342] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:38:01.736243 #59342] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:38:01.736293 #59342] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:38:01.736320 #59342] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:38:01.736343 #59342] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:38:01.736365 #59342] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:38:01.736407 #59342]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:38:01.736428 #59342]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:38:01.736454 #59342]  INFO -- : Available resources: 
+D, [2025-10-23T12:38:01.736481 #59342] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:39:53.973549 #61819] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:39:53.973988 #61819] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:39:53.974025 #61819] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:39:53.974045 #61819] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:39:53.974064 #61819] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:39:53.974083 #61819] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:39:53.974112 #61819]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:39:53.974129 #61819]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:39:53.974143 #61819]  INFO -- : Available resources: 
+D, [2025-10-23T12:39:53.974167 #61819] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T12:55:10.558956 #67645] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T12:55:10.560324 #67645] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T12:55:10.560419 #67645] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T12:55:10.560656 #67645] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T12:55:10.560823 #67645] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T12:55:10.560874 #67645] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T12:55:10.561065 #67645]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T12:55:10.561155 #67645]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T12:55:10.561283 #67645]  INFO -- : Available resources: 
+D, [2025-10-23T12:55:10.561342 #67645] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T16:40:08.967652 #84981] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T16:40:08.968940 #84981] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T16:40:08.969053 #84981] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T16:40:08.969354 #84981] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T16:40:08.969433 #84981] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T16:40:08.969486 #84981] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T16:40:08.969542 #84981]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T16:40:08.969571 #84981]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T16:40:08.969595 #84981]  INFO -- : Available resources: 
+D, [2025-10-23T16:40:08.969632 #84981] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T16:41:37.900991 #86623] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T16:41:37.902132 #86623] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T16:41:37.902204 #86623] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T16:41:37.902256 #86623] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T16:41:37.902284 #86623] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T16:41:37.902309 #86623] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T16:41:37.902497 #86623]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T16:41:37.902596 #86623]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T16:41:37.902628 #86623]  INFO -- : Available resources: 
+D, [2025-10-23T16:41:37.902660 #86623] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T17:02:54.903220 #91775] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T17:02:54.904222 #91775] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T17:02:54.904342 #91775] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T17:02:54.904567 #91775] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T17:02:54.904646 #91775] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T17:02:54.904686 #91775] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T17:02:54.904766 #91775]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T17:02:54.904802 #91775]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T17:02:54.904828 #91775]  INFO -- : Available resources: 
+D, [2025-10-23T17:02:54.904871 #91775] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T18:51:51.304005 #102280] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T18:51:51.311207 #102280] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T18:51:51.311336 #102280] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T18:51:51.311374 #102280] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T18:51:51.311408 #102280] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T18:51:51.311443 #102280] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T18:51:51.312290 #102280]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T18:51:51.312865 #102280]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T18:51:51.313016 #102280]  INFO -- : Available resources: 
+D, [2025-10-23T18:51:51.313170 #102280] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
+D, [2025-10-23T18:56:10.402312 #102498] DEBUG -- : Registered tool: project_eval
+D, [2025-10-23T18:56:10.403376 #102498] DEBUG -- : Registered tool: get_source_location
+D, [2025-10-23T18:56:10.403446 #102498] DEBUG -- : Registered tool: get_models
+D, [2025-10-23T18:56:10.403518 #102498] DEBUG -- : Registered tool: get_logs
+D, [2025-10-23T18:56:10.403618 #102498] DEBUG -- : Registered tool: get_docs
+D, [2025-10-23T18:56:10.403681 #102498] DEBUG -- : Registered tool: execute_sql_query
+I, [2025-10-23T18:56:10.403766 #102498]  INFO -- : Starting MCP server with StreamableHttpTransport: tidewave v0.4.0
+I, [2025-10-23T18:56:10.403801 #102498]  INFO -- : Available tools: project_eval, get_source_location, get_models, get_logs, get_docs, execute_sql_query
+I, [2025-10-23T18:56:10.403840 #102498]  INFO -- : Available resources: 
+D, [2025-10-23T18:56:10.403896 #102498] DEBUG -- : Starting Streamable HTTP transport (POST-only) at path: /tidewave/mcp
